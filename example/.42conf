@@ -1,0 +1,7 @@
+ext=c
+cc=gcc
+cflags=-Wall -Wextra -O2
+exclude=ft_strlen.c
+run_any=norminette
+run_any=norminette
+run_any=norminette

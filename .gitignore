@@ -1,0 +1,7 @@
+obj/
+out/
+*.o
+.out/
+dist/
+maker
+bin
