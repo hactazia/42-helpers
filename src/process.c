@@ -9,6 +9,7 @@ static void rmtree(const char *path)
 	while ((de = readdir(d)))
 	{
 		if (strcmp(de->d_name, ".") == 0 || strcmp(de->d_name, "..") == 0) continue;
+		if (strcmp(de->d_name, ".git") == 0) continue;
 		snprintf(sub, sizeof(sub), "%s/%s", path, de->d_name);
 		if (de->d_type == DT_DIR)
 			rmtree(sub);
